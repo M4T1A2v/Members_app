@@ -1,0 +1,34 @@
+[
+    {
+        "nombre": "Temperley",
+        "ubicacion": "Bs As",
+        "codigo": "A_001",
+        "miembros": [
+            {
+                "nombre": "Matti",
+                "apellido": "Gomez",
+                "edad": "18",
+                "ministerio": "Hijo de Dios"
+            }
+        ]
+    },
+    {
+        "nombre": "DIOS",
+        "ubicacion": "EL cielo",
+        "codigo": "777",
+        "miembros": [
+            {
+                "nombre": "Jesus",
+                "apellido": "Nazaret",
+                "edad": "33",
+                "ministerio": "Hijo de Dios, salvador del mundo"
+            },
+            {
+                "nombre": "Espiritu Santo",
+                "apellido": "Espiritu",
+                "edad": "00",
+                "ministerio": "Alma mia"
+            }
+        ]
+    }
+]
